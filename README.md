@@ -29,6 +29,7 @@ We use GitHub to contribute to open-source projects, improve existing code, and 
 
 Some of our contributions include:
 
+- [Musical-Match-Saga — PR #558](https://github.com/hannahro15/Musical-Match-Saga/pull/558) — Achievements icon and desktop menu layout improvements. **Merged.**
 - [Musical-Match-Saga – PR #383](https://github.com/hannahro15/Musical-Match-Saga/pull/383) — Added saved level and lives details to the Continue button. **Merged.**
 - [streamlit-gettext – PR #138](https://github.com/insolor/streamlit-gettext/pull/138) — Documentation contribution. **Merged.**
 
